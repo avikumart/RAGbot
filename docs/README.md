@@ -17,6 +17,7 @@ Welcome to the Personagraph (RAGbot) documentation library. This directory conta
 - **[Frontend Application](frontend.md)**: React 19 / Vinext client, SSR/RSC setup, test suites, and signing proxy boundary.
 - **[Database & Storage](database.md)**: Relational schema, ordered migrations (`PRAGMA user_version`), vector storage, and failure-resilient cleanup.
 - **[REST API Reference](api-reference.md)**: Endpoint specifications, request/response models, and HMAC proxy authentication.
+- **[MCP Server & Agent Skill Guide](skills-and-mcp.md)**: Tool reference for the FastMCP server (`backend/app/mcp/`) and copy-paste setup guides for Antigravity, Claude Code, Claude Desktop, Cursor, Windsurf, Zed, Codex, VS Code, and Cline.
 
 ### 3. Strategy & Evolution
 - **[Product Roadmap](roadmap.md)**: Planned phases and tracking GitHub issues ([#37](https://github.com/avikumart/RAGbot/issues/37)–[#47](https://github.com/avikumart/RAGbot/issues/47)).
